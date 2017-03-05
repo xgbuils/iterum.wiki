@@ -1,5 +1,3 @@
-# Iterum v1.0.1
-
 [![travis ci][1]][2]
 [![npm version][3]][4]
 [![Coverage Status][5]][6]
