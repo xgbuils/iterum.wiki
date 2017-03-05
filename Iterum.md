@@ -3,9 +3,6 @@
 [![Coverage Status][5]][6]
 [![Dependency Status][7]][8]
 
-## Version
-### 1.0.1
-
 `iterum` library aims to provide a lazy iterable class `Iterum` that has a set of inmutable methods inspired in [Array javascript methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) and [underscore](http://underscorejs.org/)/[lodash](https://lodash.com) functions.
 
 ## Why Iterum?
